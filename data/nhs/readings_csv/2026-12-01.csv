@@ -1,0 +1,37 @@
+collected_at,feed_generated_at,site_id,site_name,trust_code,source_id,kind,is_open,wait_minutes,wait_band_text,patients_waiting,patients_in_dept,source_as_of,is_stale
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,uhcw:coventry-urgent-treatment-centre,Coventry Urgent Treatment Centre,RKB,uhcw,utc,,,more than 1 hour,,,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,uhcw:coventry-minor-injuries-unit,Coventry Minor Injuries Unit,RKB,uhcw,miu,,,less than 1 hour,,,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,uhcw:rugby-urgent-treatment-centre-hospital-of-st-cross,Rugby Urgent Treatment Centre (Hospital of St Cross),RKB,uhcw,utc,,,less than 1 hour,,,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,uhcw:university-hospital-coventry-emergency-department,University Hospital Coventry Emergency Department,RKB,uhcw,ed,,,more than 6 hours,,,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,uhcw:university-hospital-coventry-children-s-emergency-department,University Hospital Coventry Children's Emergency Department,RKB,uhcw,children,,,more than 1 hour,,,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,uhcw:university-hospital-coventry-emergency-gynaecology-unit,University Hospital Coventry Emergency Gynaecology Unit,RKB,uhcw,ed,,,more than 1 hour,,,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,plymouth:emergency-department-derriford-hospital,Emergency Department Derriford Hospital,RK9,plymouth,ed,1,368,,19,93,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,plymouth:dartmoor-building-urgent-treatment-centre,Dartmoor Building Urgent Treatment Centre,RK9,plymouth,utc,1,26,,5,16,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,torbay:torbay-hospital-emergency-department,Torbay Hospital Emergency Department,RA9,torbay,ed,1,36,,6,64,2026-12-01T10:00:51.803Z,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,torbay:newton-abbot-community-hospital-urgent-treatment-centre,Newton Abbot Community Hospital Urgent Treatment Centre,RA9,torbay,utc,1,32,,5,13,2026-12-01T10:00:51.803Z,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,mcht:leighton-hospital-emergency-department,Leighton Hospital Emergency Department,RBT,mcht,ed,,520,,,63,2026-12-01T10:00:51.803Z,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,swbh:midland-metropolitan-university-hospital-emergency-department,Midland Metropolitan University Hospital Emergency Department,RXK,swbh,ed,,396,,,,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,swbh:midland-metropolitan-university-hospital-children-s-emergency-department,Midland Metropolitan University Hospital Children's Emergency Department,RXK,swbh,children,,56,,,,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,mkuh:milton-keynes-university-hospital-emergency-department,Milton Keynes University Hospital Emergency Department,RD8,mkuh,ed,,,,,68,2026-12-01T10:00:51.803Z,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,uhb:good-hope-hospital-emergency-department,Good Hope Hospital Emergency Department,RRK,uhb,ed,,741,,,,2026-12-01T10:00:51.803Z,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,uhb:heartlands-hospital-emergency-department,Heartlands Hospital Emergency Department,RRK,uhb,ed,,668,,,,2026-12-01T10:00:51.803Z,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,uhb:queen-elizabeth-hospital-birmingham-emergency-department,Queen Elizabeth Hospital Birmingham Emergency Department,RRK,uhb,ed,,275,,,,2026-12-01T10:00:51.803Z,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,uhb:solihull-hospital-urgent-treatment-centre,Solihull Hospital Urgent Treatment Centre,RRK,uhb,utc,,65,,,,2026-12-01T10:00:51.803Z,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,whh:warrington-hospital-emergency-department,Warrington Hospital Emergency Department,RWW,whh,ed,,,over 4 hours,,,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,whh:runcorn-urgent-treatment-centre,Runcorn Urgent Treatment Centre,RWW,whh,utc,,,,,,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,wyevalley:hereford-county-hospital-emergency-department,Hereford County Hospital Emergency Department,RLQ,wyevalley,ed,,648,,21,60,2026-12-01T10:00:51.803Z,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,ncic:cumberland-infirmary-emergency-department,Cumberland Infirmary Emergency Department,RNN,ncic,ed,,,over 4 hours,,56,2026-12-01T09:50:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,ncic:west-cumberland-hospital-emergency-department,West Cumberland Hospital Emergency Department,RNN,ncic,ed,,,1 hour - 1 hour 30 minutes,,26,2026-12-01T09:50:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:west-cornwall-hospital-penzance-urgent-treatment-centre,West Cornwall Hospital Penzance Urgent Treatment Centre,REF,cornwall,utc,1,66,,8,16,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:bodmin-minor-injury-unit,Bodmin Minor Injury Unit,REF,cornwall,miu,1,14,,4,7,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:camborne-redruth-minor-injury-unit,Camborne Redruth Minor Injury Unit,REF,cornwall,miu,1,76,,12,28,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:falmouth-minor-injury-unit,Falmouth Minor Injury Unit,REF,cornwall,miu,1,27,,2,4,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:helston-minor-injury-unit,Helston Minor Injury Unit,REF,cornwall,miu,1,0,,0,1,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:launceston-minor-injury-unit,Launceston Minor Injury Unit,REF,cornwall,miu,1,60,,2,8,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:liskeard-minor-injury-unit,Liskeard Minor Injury Unit,REF,cornwall,miu,1,12,,3,4,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:newquay-minor-injury-unit,Newquay Minor Injury Unit,REF,cornwall,miu,0,,,,,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:st-austell-minor-injury-unit,St Austell Minor Injury Unit,REF,cornwall,miu,1,5,,1,9,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:isles-of-scilly-hospital-minor-injury-unit,Isles of Scilly Hospital Minor Injury Unit,REF,cornwall,miu,1,0,,0,0,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:stratton-minor-injury-unit,Stratton Minor Injury Unit,REF,cornwall,miu,1,0,,0,6,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,cornwall:royal-cornwall-hospital-truro-emergency-department,Royal Cornwall Hospital Truro Emergency Department,REF,cornwall,ed,1,32,,8,92,2026-12-01T10:00:00,0
+2026-12-01T10:01:23Z,2026-12-01T10:01:23.433Z,southamptonutc:southampton-urgent-treatment-centre,Southampton Urgent Treatment Centre,NTPAN,southamptonutc,utc,,120,,,,2026-12-01T09:40:00,0
