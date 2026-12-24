@@ -90,3 +90,32 @@ collected_at,feed_generated_at,site_id,site_name,trust_code,source_id,kind,is_op
 2026-12-24T16:39:48Z,2026-12-24T16:39:48.319Z,cornwall:stratton-minor-injury-unit,Stratton Minor Injury Unit,REF,cornwall,miu,1,0,,0,3,2026-12-24T16:30:00,0
 2026-12-24T16:39:48Z,2026-12-24T16:39:48.319Z,cornwall:royal-cornwall-hospital-truro-emergency-department,Royal Cornwall Hospital Truro Emergency Department,REF,cornwall,ed,1,138,,14,40,2026-12-24T16:30:00,0
 2026-12-24T16:39:48Z,2026-12-24T16:39:48.319Z,southamptonutc:southampton-urgent-treatment-centre,Southampton Urgent Treatment Centre,NTPAN,southamptonutc,utc,,60,,,,2026-12-24T11:08:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,uhcw:coventry-urgent-treatment-centre,Coventry Urgent Treatment Centre,RKB,uhcw,utc,,,more than 1 hour,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,uhcw:coventry-minor-injuries-unit,Coventry Minor Injuries Unit,RKB,uhcw,miu,,,less than 1 hour,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,uhcw:rugby-urgent-treatment-centre-hospital-of-st-cross,Rugby Urgent Treatment Centre (Hospital of St Cross),RKB,uhcw,utc,,,less than 1 hour,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,uhcw:university-hospital-coventry-emergency-department,University Hospital Coventry Emergency Department,RKB,uhcw,ed,,,more than 3 hours,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,uhcw:university-hospital-coventry-children-s-emergency-department,University Hospital Coventry Children's Emergency Department,RKB,uhcw,children,,,more than 3 hours,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,uhcw:university-hospital-coventry-emergency-gynaecology-unit,University Hospital Coventry Emergency Gynaecology Unit,RKB,uhcw,ed,,,more than 2 hours,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,plymouth:emergency-department-derriford-hospital,Emergency Department Derriford Hospital,RK9,plymouth,ed,1,94,,22,74,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,plymouth:dartmoor-building-urgent-treatment-centre,Dartmoor Building Urgent Treatment Centre,RK9,plymouth,utc,1,164,,2,7,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,torbay:torbay-hospital-emergency-department,Torbay Hospital Emergency Department,RA9,torbay,ed,1,100,,7,35,2026-12-24T21:20:51.748Z,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,torbay:newton-abbot-community-hospital-urgent-treatment-centre,Newton Abbot Community Hospital Urgent Treatment Centre,RA9,torbay,utc,0,,,,,2026-12-24T21:20:51.748Z,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,mcht:leighton-hospital-emergency-department,Leighton Hospital Emergency Department,RBT,mcht,ed,,132,,,53,2026-12-24T21:20:51.748Z,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,swbh:midland-metropolitan-university-hospital-emergency-department,Midland Metropolitan University Hospital Emergency Department,RXK,swbh,ed,,302,,,,2026-12-24T21:15:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,swbh:midland-metropolitan-university-hospital-children-s-emergency-department,Midland Metropolitan University Hospital Children's Emergency Department,RXK,swbh,children,,66,,,,2026-12-24T21:15:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,mkuh:milton-keynes-university-hospital-emergency-department,Milton Keynes University Hospital Emergency Department,RD8,mkuh,ed,,,,,44,2026-12-24T21:20:51.748Z,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,wyevalley:hereford-county-hospital-emergency-department,Hereford County Hospital Emergency Department,RLQ,wyevalley,ed,,302,,23,43,2026-12-24T21:20:51.748Z,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,ncic:cumberland-infirmary-emergency-department,Cumberland Infirmary Emergency Department,RNN,ncic,ed,,,2 hours - 2 hours 30 minutes,,45,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,ncic:west-cumberland-hospital-emergency-department,West Cumberland Hospital Emergency Department,RNN,ncic,ed,,,1 hour - 1 hour 30 minutes,,11,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:west-cornwall-hospital-penzance-urgent-treatment-centre,West Cornwall Hospital Penzance Urgent Treatment Centre,REF,cornwall,utc,1,0,,0,0,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:bodmin-minor-injury-unit,Bodmin Minor Injury Unit,REF,cornwall,miu,1,0,,0,4,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:camborne-redruth-minor-injury-unit,Camborne Redruth Minor Injury Unit,REF,cornwall,miu,1,0,,0,7,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:falmouth-minor-injury-unit,Falmouth Minor Injury Unit,REF,cornwall,miu,0,,,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:helston-minor-injury-unit,Helston Minor Injury Unit,REF,cornwall,miu,0,,,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:launceston-minor-injury-unit,Launceston Minor Injury Unit,REF,cornwall,miu,0,,,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:liskeard-minor-injury-unit,Liskeard Minor Injury Unit,REF,cornwall,miu,0,,,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:newquay-minor-injury-unit,Newquay Minor Injury Unit,REF,cornwall,miu,0,,,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:st-austell-minor-injury-unit,St Austell Minor Injury Unit,REF,cornwall,miu,0,,,,,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:isles-of-scilly-hospital-minor-injury-unit,Isles of Scilly Hospital Minor Injury Unit,REF,cornwall,miu,1,0,,0,0,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:stratton-minor-injury-unit,Stratton Minor Injury Unit,REF,cornwall,miu,1,0,,0,0,2026-12-24T21:20:00,0
+2026-12-24T21:30:03Z,2026-12-24T21:30:03.639Z,cornwall:royal-cornwall-hospital-truro-emergency-department,Royal Cornwall Hospital Truro Emergency Department,REF,cornwall,ed,1,162,,21,54,2026-12-24T21:20:00,0
